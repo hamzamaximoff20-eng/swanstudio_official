@@ -26,6 +26,23 @@ assets/
 README.md
 ```
 
+## Preview on your computer
+
+1. On GitHub, select the branch containing the website, then choose
+   **Code → Download ZIP**. Downloading only `index.html` does not include
+   the styling, scripts, or images.
+2. Extract the entire ZIP into a folder; do not move `index.html` out of it.
+   The files `style.css`, `data.js`, and `script.js` must be next to
+   `index.html`, with the `pages` and `assets` folders alongside them.
+3. Open `index.html` in a modern browser. JavaScript must be enabled for the
+   navigation and interactive archives.
+
+If the page is white and unstyled, check the extracted folder and filenames
+(including capitalization) and download the complete ZIP again if needed.
+If the site is deployed, check that all files are present on the branch
+selected in Pages settings. The website is currently on the
+`copilot/swan-studio-website-development` branch until merged.
+
 ## Editing the site
 
 - **Page text:** edit the relevant HTML file. The home page text is in

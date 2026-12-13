@@ -11,6 +11,8 @@
   --mono: "Courier New", Courier, monospace;
 }
 * { box-sizing: border-box; }
+.stylesheet-warning { display: none; }
+.script-warning { margin: 0; padding: 12px 5%; background: #e6e3d6; color: #171915; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: #101210; color: var(--text); font-family: Arial, Helvetica, sans-serif; line-height: 1.6; }
 body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 20; background: repeating-linear-gradient(to bottom, transparent 0, transparent 3px, rgba(0,0,0,.13) 4px), radial-gradient(ellipse at center, transparent 48%, rgba(0,0,0,.18) 100%); opacity: .48; animation: signal 22s infinite; }

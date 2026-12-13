@@ -227,4 +227,5 @@
     card.append(img, content);
     news.append(card);
   });
+  document.querySelector("#script-warning")?.remove();
 })();
