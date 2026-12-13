@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480">
+  <rect width="400" height="480" fill="#282d27"/>
+  <rect x="18" y="18" width="364" height="444" fill="none" stroke="#667061"/>
+  <circle cx="200" cy="165" r="54" fill="none" stroke="#83907c" stroke-width="2"/>
+  <path d="M105 335c6-68 44-105 95-105s89 37 95 105z" fill="none" stroke="#83907c" stroke-width="2"/>
+  <text x="200" y="405" fill="#abb7a1" font-family="monospace" font-size="14" text-anchor="middle" letter-spacing="2">PORTRAIT PENDING</text>
+</svg>
